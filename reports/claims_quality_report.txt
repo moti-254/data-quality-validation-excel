@@ -1,0 +1,7 @@
+CLAIMS DATA QUALITY ISSUES:
+
+Row 3: Missing service_date
+Row 4: Missing patient_id
+Row 4: Invalid charge_amount (must be positive)
+Row 5: Missing claim_status
+Row 6: charge_amount is not numeric
